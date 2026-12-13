@@ -23,3 +23,8 @@
 .mobilecase76 .nav45 button{border:0;background:transparent;min-height:32px}
 .mobilecase76 .toolbar601 button{border:0;background:transparent}
 #modal details{margin:8px 0;padding:10px;border-radius:12px;background:#ffffff0b}#modal summary{cursor:pointer;font-family:system-ui,sans-serif;padding:5px}#modal details button{display:block;width:100%;margin-top:6px;text-align:left}
+
+/* Keep the same logical shelf capacity in every room. */
+.mobilecase76 #view > p.muted{display:none!important}
+.mobilecase76 #view > .nav45{margin:2px 0}
+.mobilecase76 .fit76{width:100%;max-width:100%}
