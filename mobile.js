@@ -19,3 +19,8 @@ placeBooks=function(){let c=cabinet(),r=current();if(!c||!r)return;let list=[...
 // Room entry opens the first full bookcase; explicit overview remains available.
 const go781=go;go=function(r,c){let target=data.rooms.find(x=>x.id===r);return go781(r,c??target?.cases[0]?.id??null)};
 function overview781(){let r=current();if(r)go781(r.id,null)}
+
+// Render-only natural leaning, without modifying stored spine designs.
+function lean783(){let c=cabinet();if(!c||data.naturalLean783===false||editing)return;document.querySelectorAll('#view .case:not(.mini) .shelf').forEach((el,i)=>{let a=ordered783(c.shelves[i]||[]);for(let j=0;j<a.length;j++){let o=a[j];if(o.kind!=='book'||o.tilt)continue;let node=el.querySelector('[data-id="'+o.id+'"]');if(!node)continue;let next=a[j+1],right=next?left783(next):shelfW783,gap=right-left783(o)-width783(o),h=node.offsetHeight;if(gap<7||gap>Math.min(35,h*.25)||!h)continue;if(next&&next.kind!=='book')continue;let angle=Math.asin(Math.min(.25,gap/h))*180/Math.PI;node.style.transformOrigin='bottom right';node.style.transform=`rotate(${angle}deg)`;}})}
+const render783=render;render=function(){render783();lean783()};
+const options783=options77;options77=function(){options783();let d=$('#modal details:nth-of-type(2)');if(d){let b=document.createElement('button');b.textContent='Natural book leaning: '+(data.naturalLean783===false?'Off':'On');b.onclick=()=>{data.naturalLean783=data.naturalLean783===false;save();render();b.textContent='Natural book leaning: '+(data.naturalLean783===false?'Off':'On')};d.append(b)}};lean783();
