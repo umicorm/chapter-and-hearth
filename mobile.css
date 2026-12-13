@@ -14,3 +14,12 @@
 .mobilecase76 .fit76 .case:not(.editing) .item{touch-action:pan-y}
 .mobilecase76 .fit76 .case.editing .item{touch-action:none}
 .mobilecase76.gallery .fit76>.case{zoom:1!important}
+
+/* Stable logical geometry, scaled uniformly after layout. */
+#view .case:not(.mini){width:340px!important;max-width:none!important;box-sizing:border-box;flex:none}
+.fit76{overflow:visible;position:relative;align-items:flex-start}
+.fit76>.case{transform-origin:top center;zoom:1!important}
+.mobilecase76 #nav button:last-child{display:none}
+.mobilecase76 .nav45 button{border:0;background:transparent;min-height:32px}
+.mobilecase76 .toolbar601 button{border:0;background:transparent}
+#modal details{margin:8px 0;padding:10px;border-radius:12px;background:#ffffff0b}#modal summary{cursor:pointer;font-family:system-ui,sans-serif;padding:5px}#modal details button{display:block;width:100%;margin-top:6px;text-align:left}
