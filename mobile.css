@@ -1,0 +1,16 @@
+/* Mobile viewing chrome; original artwork and storage untouched */
+.mobilecase76 main{padding:8px 10px env(safe-area-inset-bottom,8px)}
+.mobilecase76 header,.mobilecase76 main>p,.mobilecase76 main>.tools{display:none!important}
+.mobilecase76 #notice:empty{display:none}
+.mobilecase76 #nav{margin:2px 0;flex-wrap:nowrap;overflow-x:auto}
+.mobilecase76 #nav button,.mobilecase76 .nav45 button,.mobilecase76 .toolbar601 button{font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif;border-radius:12px;min-height:36px}
+.mobilecase76 .nav45{display:flex;align-items:center;justify-content:center;gap:6px;margin:3px 0}
+.mobilecase76 .nav45 button{font-size:16px;min-width:36px;padding:6px 9px}
+.mobilecase76 .caseheading601{font-family:-apple-system,BlinkMacSystemFont,system-ui,sans-serif;font-size:15px;cursor:pointer;margin:4px 0}
+.fit76{display:flex;justify-content:center;width:100%;touch-action:pan-y}
+.fit76>.case{width:100%;flex:none;margin:0!important;transform-origin:top center}
+.mobilecase76 .toolbar601{margin:5px 0;position:sticky;bottom:0;backdrop-filter:blur(18px);border-radius:16px}
+.mobilecase76 .toolbar601 button{font-size:12px}
+.mobilecase76 .fit76 .case:not(.editing) .item{touch-action:pan-y}
+.mobilecase76 .fit76 .case.editing .item{touch-action:none}
+.mobilecase76.gallery .fit76>.case{zoom:1!important}
