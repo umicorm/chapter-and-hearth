@@ -16,7 +16,7 @@
 .mobilecase76.gallery .fit76>.case{zoom:1!important}
 
 /* Stable logical geometry, scaled uniformly after layout. */
-#view .case:not(.mini){width:480px!important;max-width:none!important;box-sizing:border-box;flex:none}
+#view .case:not(.mini){width:544px!important;max-width:none!important;box-sizing:border-box;flex:none}
 .fit76{overflow:visible;position:relative;align-items:flex-start}
 .fit76>.case{transform-origin:top center;zoom:1!important}
 .mobilecase76 #nav button:last-child{display:none}
@@ -30,4 +30,4 @@
 .mobilecase76 .fit76{width:100%;max-width:100%}
 
 /* Same logical geometry for all rooms; never stretch contents. */
-.mobilecase76 #view .fit76>.case{width:480px!important;min-width:480px!important;max-width:none!important}
+.mobilecase76 #view .fit76>.case{width:544px!important;min-width:544px!important;max-width:none!important}
