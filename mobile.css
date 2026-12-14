@@ -31,3 +31,5 @@
 
 /* Same logical geometry for all rooms; never stretch contents. */
 .mobilecase76 #view .fit76>.case{width:544px!important;min-width:544px!important;max-width:none!important}
+
+#modal .ch-body{min-width:0;box-sizing:border-box;overflow-x:hidden}#modal input,#modal select,#modal textarea{box-sizing:border-box;max-width:100%;min-width:0}#modal .swatches521{display:flex!important;flex-wrap:wrap!important;gap:8px!important;align-items:center}#modal .swatches521 button,#modal .swatches521 .custom521{width:32px!important;height:32px!important;min-width:32px!important;max-width:32px!important;flex:0 0 32px!important;padding:0!important;border-radius:50%!important;box-sizing:border-box}#modal .swatches521 .custom521{position:relative;overflow:hidden;display:grid;place-items:center}#modal .custom521 input{position:absolute;inset:0;opacity:0;width:100%;height:100%}#modal .preview521{position:sticky;top:58px;z-index:2;background:#241e18;padding:6px}#modal #studioPreview{height:180px!important;margin:auto}#modal .actions521{position:sticky;bottom:0;background:#392a1e;padding:6px;z-index:3}
